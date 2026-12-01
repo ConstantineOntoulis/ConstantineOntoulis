@@ -16,7 +16,7 @@ Based in Greece, focused on backend software engineering, application architectu
 ## Technical Stack
 
 - **Backend:** C#, .NET, ASP.NET Core, EF Core, LINQ
-- **Databases:** SQL, SQL Server
+- **Databases:** SQL, SQL Server, PostgresSQL, MySQL
 - **Testing:** xUnit, Moq
 - **Tooling:** Git, GitHub Actions, Docker, Postman, OpenAPI
 - **Frontend:** HTML, CSS, JavaScript
